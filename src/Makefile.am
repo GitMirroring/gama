@@ -18,7 +18,8 @@ if GNU_GAMA_LOCAL_TEST_YAML_CPP
    GAMA_YAML = gama-local-yaml2gkf
 endif
 
-bin_PROGRAMS = $(GAMA_LOCAL) $(COMPARE_XYZ) $(GAMA_G3) $(GAMA_YAML)
+bin_PROGRAMS = $(GAMA_LOCAL) $(COMPARE_XYZ) $(GAMA_YAML) \
+               $(GAMA_G3)
 
 gama_local_SOURCES = gama-local.cpp
 gama_local_LDADD   = $(top_builddir)/lib/libgama.a
